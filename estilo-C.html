@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="plugins/fontawesome/css/all.min.css">
 <link rel="stylesheet" href="plugins/customcontrols/style.css">
 <link rel="stylesheet" href="plugins/chalkboard/style.css">
+<link rel="stylesheet" href="plugins/menu/menu.css">
 <style>
 @font-face{font-family:Inter;font-weight:400;src:url(assets/inter-400.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:700;src:url(assets/inter-700.woff2) format("woff2")}
@@ -431,11 +432,12 @@ section[data-block="1"]{--accent:#006d77}section[data-block="2"]{--accent:#6b3fa
 <script src="plugins/anything/plugin.js"></script>
 <script src="plugins/customcontrols/plugin.js"></script>
 <script src="plugins/chalkboard/plugin.js"></script>
+<script src="plugins/menu/menu.js"></script>
 <script src="interactivo.js"></script>
 <script>
 Reveal.initialize({width:1920,height:1080,margin:0,center:false,hash:true,transition:'slide',scrollActivationWidth:null,transitionSpeed:'default',slideNumber:false,pdfSeparateFragments:false,anything:ANYTHING_CONFIG,chart:{defaults:{color:'#12343b',font:{family:'Outfit',size:28}}},
 customcontrols:{controls:[{icon:'<i class="fa fa-pen-square"></i>',title:'Pizarra (B)',action:'RevealChalkboard.toggleChalkboard();'},{icon:'<i class="fa fa-pen"></i>',title:'Anotar sobre la diapositiva (C)',action:'RevealChalkboard.toggleNotesCanvas();'}]},
-plugins:[RevealNotes,RevealAnything,RevealChart,RevealCustomControls,RevealChalkboard]});
+menu:{path:"plugins/menu/",loadIcons:false,side:"left",width:"third",numbers:"h.v",titleSelector:"h2, h1",useTextContentForMissingTitles:false,openButton:true,keyboard:true},plugins:[RevealNotes,RevealAnything,RevealChart,RevealCustomControls,RevealChalkboard,RevealMenu]});
 </script>
 </body>
 </html>
